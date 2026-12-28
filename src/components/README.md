@@ -23,3 +23,8 @@ A fintech-inspired expense manager built to handle group spending, multi-space b
    ```bash
    git clone [https://github.com/Omkar-Yadav2811/splitease.git](https://github.com/Omkar-Yadav2811/splitease.git)
    cd splitease
+
+## License & Usage
+© Omkar Yadav. All Rights Reserved.
+
+Viewing this repository is permitted for evaluation and portfolio review purposes only. No part of this code, workflow documentation, or project material may be copied, modified, distributed, or reused without prior written permission from the author.
